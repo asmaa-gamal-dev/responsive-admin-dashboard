@@ -1,0 +1,566 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  border: none;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+li {
+  list-style: none;
+}
+img {
+  width: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  /* font-family: "Caveat", cursive; */
+  /* font-family: "Indie Flower", cursive; */
+  font-size: 0.88rem;
+  height: 100vh;
+  width: 100%;
+  background: var(--color-background);
+  user-select: none;
+    overflow-x: hidden;
+  width: 100%; 
+  overflow-x: hidden;
+ 
+}
+html {
+  font-size: 14px;
+  overflow-x: hidden;
+  width: 100%;
+}
+h1 {
+  font-size: 1.8rem;
+}
+h2 {
+  font-size: 1.4rem;
+}
+h3 {
+  font-size: 0.87rem;
+}
+h4 {
+  font-size: 0.8rem;
+}
+h5 {
+  font-size: 0.77rem;
+}
+small {
+  font-size: 0.75rem;
+}
+
+:root {
+  --color-primary: #7380ec;
+  --color-danger: #ff7782;
+  --color-success: #41f1b6;
+  --color-warning: #ffbb55;
+  --color-white: #fff;
+  --color-info-dark: #7d8da1;
+  --color-info-light: #dce1eb;
+  --color-dark: #363949;
+  --color-light: rgba(132, 139, 200, 0.18);
+  --color-dark-variant: #677483;
+  --color-primary-variant: #111e88;
+  --color-background: #f6f6f9;
+  --card-border-ridus: 2rem;
+  --card-border-ridus-1: 0.4rem;
+  --card-border-ridus-2: 0.8rem;
+  --card-border-ridus-3: 1.2rem;
+  --card-padding: 28.8px;
+  --pading-1: 1.2rem;
+  --box-shadow: 0 32px 48px var(--color-light);
+}
+
+.green {
+  background-color: #41f1b6;
+}
+
+.contanier {
+  width: 95%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 224px auto 368px;
+  gap: 1.8rem;
+  margin: 0 auto;
+}
+aside {
+  height: 100vh;
+}
+
+.contanier aside .logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 22.4px;
+}
+.contanier aside .logo-infow {
+  display: flex;
+  gap: 12.8px;
+}
+.contanier aside .logo-infow img {
+  height: 32px;
+  width: 32px;
+  margin-left: 1.25rem;
+}
+.contanier aside .logo-infow h2 {
+  color: var(--color-dark);
+  font-weight: 700;
+  font-size: 24px;
+  word-spacing: -0.4375rem;
+}
+.contanier aside .logo-infow h2 span {
+  color: var(--color-danger);
+}
+.contanier aside .logo-icon span {
+  font-size: 20.8px;
+  display: none;
+}
+aside .sidebar {
+  position: relative;
+  top: 40px;
+  height: 87vh;
+}
+aside .sidebar a:last-child {
+  position: absolute;
+  bottom: 32px;
+  width: 100%;
+}
+aside .sidebar a {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 8px;
+  color: var(--color-info-dark);
+  margin-left: 24px;
+  padding-left: 0.4375rem;
+  height: 2.5rem;
+}
+aside .sidebar a.active {
+  background-color: var(--color-light);
+  color: var(--color-primary);
+  position: relative;
+}
+
+aside .sidebar a span {
+  font-size: 19.2px;
+  transition: all 0.5s ease;
+}
+aside .sidebar a:hover span {
+  margin-left: 16px;
+}
+aside .sidebar h3 {
+  font-weight: 500;
+  padding-top: 0.4375rem;
+  text-transform: capitalize;
+}
+aside .sidebar h3 small {
+  background: var(--color-danger);
+  color: var(--color-white);
+  margin-left: 8px;
+  padding: 5px 7px;
+  border-radius: 7px;
+}
+/* ------------- END ASIDE---------------*/
+.top .title {
+  margin-top: 24px;
+}
+.top .title h2 {
+  font-weight: 700;
+}
+
+.title .top-input .data {
+  padding: 8px 25.6px;
+  border-radius: var(--card-border-ridus-1);
+  border: none;
+  background-color: var(--color-light);
+  margin-bottom: 16px;
+}
+.top .cards {
+  /* display: grid; 
+   grid-template-columns:repeat(3, 1fr); */
+  display: flex;
+  /* flex-wrap:wrap ; */
+  align-items: center;
+  justify-content: center;
+  gap: 25.6px;
+}
+
+.top .cards .card {
+  /* padding: var(--card-padding); */
+  padding: 3.125rem 3.4375rem;
+  border-radius: var(--card-border-ridus);
+  box-shadow: var(--box-shadow);
+  background: var(--color-white);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  transition: all 300ms ease;
+  border: none;
+  margin-top: 1.25rem;
+}
+.top .cards .card:hover {
+  box-shadow: none;
+}
+.top .cards .card i {
+  padding: 8px;
+  border-radius: 50%;
+  color: var(--color-white);
+  font-size: 24px;
+}
+.top .cards .saless i {
+  background-color: var(--color-primary);
+}
+.top .cards .expenses i {
+  background-color: var(--color-danger);
+}
+.top .cards .income i {
+  background: var(--color-success);
+}
+.top .cards .card h4 {
+  margin: 16px 0 9.6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.top .cards .card span {
+  font-size: 18.5008px;
+  font-weight: 800;
+}
+.top .cards .card small {
+  margin-top: 1rem;
+}
+.cards .card .pro {
+  position: relative;
+  height: 5.625rem;
+  width: 5.625rem;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.cards .card .pro svg {
+  height: 112px;
+  width: 112px;
+}
+.cards .card .pro svg circle {
+  stroke: var(--color-primary);
+  stroke-width: 14;
+  stroke-linecap: round;
+  stroke-dasharray: 110;
+  stroke-dashoffset: 91;
+  transform: translate(0.3125rem, 0.3125rem);
+  fill: none;
+}
+.cards .sales .card-sales-progress svg circle {
+  stroke-dasharray: 200;
+  stroke-dashoffset: -30;
+}
+.cards .expenses .card-expenses-progress svg circle {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 20;
+}
+.cards .income .card-income-progress svg circle {
+  stroke-dasharray: 91;
+  stroke-dashoffset: 35;
+}
+
+.cards .card .pro .number {
+  position: absolute;
+  top: 0.625rem;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.recent-order {
+  margin-top: 2rem;
+  overflow-x:auto;
+  width:100%;
+}
+.recent-order h2 {
+  font-weight: 700;
+}
+.recent-order table {
+  padding: var(--card-padding);
+  box-shadow: var(--box-shadow);
+  width: 100%;
+  border-radius: var(--card-border-ridus);
+  text-align: center;
+  transition: all 300ms ease;
+  background: var(--color-white);
+}
+.recent-order table:hover {
+  box-shadow: none;
+}
+.recent-order table thead tr th {
+  height: 3rem;
+}
+.recent-order table tbody td {
+  height: 2.7rem;
+  border-bottom: 1px solid var(--color-light);
+  color: var(--color-dark-variant);
+  font-weight: 500;
+}
+.recent-order table tbody tr:last-child td {
+  border-bottom: none;
+}
+.recent-order a {
+  text-align: center;
+  margin: 1rem auto;
+  color: var(--color-primary);
+  display: block;
+}
+.recent-order table tbody td button {
+  padding: 4px 13px;
+  border-radius: var(--card-border-ridus-1);
+}
+
+/* --------End Main---------- */
+.right {
+  margin-top: 1.4rem;
+}
+.right .right-top #menu-btn {
+  display: none;
+  background: darkgreen;
+}
+.right .right-top {
+  display: flex;
+  justify-content: flex-end;
+}
+.right .right-top .theme-toggler {
+  background: var(--color-light);
+  border-radius: var(--card-border-ridus-1);
+  width: 4.2rem;
+  height: 1.6rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.right .right-top .theme-toggler span {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.right .right-top .theme-toggler .active {
+  background: var(--color-primary);
+  border-radius: var(--card-border-ridus-1);
+  color: white;
+}
+.right .recent-ubdate .updates {
+  padding: var(--card-padding);
+  box-shadow: var(--box-shadow);
+  border-radius: var(--card-border-ridus);
+  transition: all 300ms ease;
+  margin-top: 1rem;
+}
+.right .recent-ubdate .updates:hover {
+  box-shadow: none;
+}
+.right .recent-ubdate h2 {
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+}
+
+.right .recent-ubdate .updates .update {
+  display: grid;
+  grid-template-columns: 2.6rem auto;
+  gap: 1rem;
+  align-items: center;
+}
+.right .recent-ubdate .updates .update img {
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+}
+.sales {
+  margin-top: 1.5rem;
+}
+.sales h2 {
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+}
+.sales .items .item {
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.7rem;
+  padding: 12px var(--card-padding);
+  border-radius: var(--card-border-ridus-3);
+  box-shadow: var(--box-shadow);
+  transition: all 300ms ease;
+}
+.sales .items .item:hover {
+  box-shadow: none;
+}
+.sales .items .item .item-left {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0;
+  width: 60%;
+}
+.sales .items .item .item-left span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sales .items .item .item-left h3 {
+  color: var(--color-dark);
+  margin-right: 27px;
+}
+
+.sales .items .item .item-right {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 40%;
+}
+.sales .items .item .item-right span {
+  color: var(--color-dark);
+  color: #41f1b6;
+}
+.sales .items .item .item-right p {
+  color: var(--color-primary);
+  margin-top: 12px;
+}
+.sales .items .item:last-child {
+  display: flex;
+  justify-content: center;
+  border: 2px var(--color-primary) dashed;
+  color: var(--color-primary);
+}
+.sales .items .item:last-child p {
+  font-weight: 800;
+  font-size: 15px;
+}
+
+/* -------product css----- */
+.navbar .navbar-brand img {
+  height: 2rem;
+}
+.navbar .navbar-collapse form input {
+  background-color: transparent;
+  /* border: .0313rem solid #696666; */
+}
+.navbar .navbar-collapse ul li .active-link {
+  color: #e15964;
+}
+.w-90 {
+  width: 16.875rem;
+}
+.rose {
+  background: #e15964;
+}
+.product .container .card {
+  background-color: #d5d1d1;
+  box-shadow: 0rem 0rem 0.5rem rgba(225, 225, 225, 1);
+  width: 260px;
+  border-radius: 0.625rem;
+  backdrop-filter: blur(0.5625rem);
+  border: 0.125rem solid transparent;
+  transition: all 0.5s ease;
+  margin-bottom: 12px;
+  background-color: lightgrey;
+}
+.product .container .card:hover {
+  background-color: transparent;
+  border-color: #d5d1d1;
+  backdrop-filter: blur(1.25rem);
+  box-shadow: none;
+}
+.product .container .card h3 {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 9px;
+  font-weight: 600;
+}
+.product .container .card p {
+  text-align: center;
+  font-weight: 500;
+}
+.two {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+.navbar {
+  padding: 30px 0px;
+}
+
+/* media */
+.contanier {
+  width: 95%;
+  display: grid;
+  grid-template-columns: 224px auto 368px;
+}
+
+.contanier {
+  width: 95%;
+  display: grid;
+  grid-template-columns: 240px 1fr 320px;
+  gap: 1.5rem;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .contanier {
+    grid-template-columns: 1fr;
+    justify-content:center;
+  }
+
+  aside {
+    display: none;
+  }
+
+  .top .cards {
+    flex-direction: column;
+    align-items: stretch;
+    margin-left:7px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .recent-order table {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 992px) {
+  .contanier {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .right {
+    grid-column: 1 / -1;
+  }
+
+  .top .cards {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 768px) {
+  aside {
+    position: fixed;
+    left: -100%;
+    top: 0;
+    height: 100vh;
+    background: white;
+    transition: 0.3s;
+  }
+
+  aside.active {
+    left: 0;
+  }
+}
